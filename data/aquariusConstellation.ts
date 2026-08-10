@@ -66,8 +66,8 @@ export const navStars: NavStar[] = [
   {
     id: "zeta",
     name: "Zeta Aquarii",
-    label: "Resume",
-    href: "/CassidyPriestley-resume.pdf",
+    label: "Tech Stack",
+    href: "/stack",
     x: 10,
     y: 78,
     size: 18,
